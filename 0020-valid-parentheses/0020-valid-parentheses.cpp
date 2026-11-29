@@ -5,8 +5,6 @@ public:
         for(char ch:s){
             if(ch=='(' || ch=='[' || ch=='{')
             st.push(ch);
-
-
             else{
                 if(st.empty()) return 0;
                 char top=st.top();
