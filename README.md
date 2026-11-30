@@ -777,6 +777,7 @@ Feel free to reference solutions, but challenge yourself to solve them independe
 | [2206-divide-array-into-equal-pairs](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2293-min-max-game](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/2293-min-max-game/) | Easy |
+| [2373-largest-local-values-in-a-matrix](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/2373-largest-local-values-in-a-matrix/) | Easy |
 | [2418-sort-the-people](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/2418-sort-the-people/) | Easy |
 | [2463-minimum-total-distance-traveled](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/2463-minimum-total-distance-traveled/) | Hard |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/2515-shortest-distance-to-target-string-in-a-circular-array/) | Easy |
@@ -1202,6 +1203,7 @@ Feel free to reference solutions, but challenge yourself to solve them independe
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1861-rotating-the-box](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1861-rotating-the-box/) | Medium |
+| [2373-largest-local-values-in-a-matrix](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/2373-largest-local-values-in-a-matrix/) | Easy |
 | [2643-row-with-maximum-ones](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/2643-row-with-maximum-ones/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
