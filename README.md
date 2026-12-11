@@ -765,6 +765,7 @@ Feel free to reference solutions, but challenge yourself to solve them independe
 | [1861-rotating-the-box](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1861-rotating-the-box/) | Medium |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1870-minimum-speed-to-arrive-on-time/) | Medium |
+| [1901-find-a-peak-element-ii](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
@@ -1012,6 +1013,7 @@ Feel free to reference solutions, but challenge yourself to solve them independe
 | [1539-kth-missing-positive-number](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1539-kth-missing-positive-number/) | Easy |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1870-minimum-speed-to-arrive-on-time/) | Medium |
+| [1901-find-a-peak-element-ii](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2540-minimum-common-value](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/2540-minimum-common-value/) | Easy |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
@@ -1217,6 +1219,7 @@ Feel free to reference solutions, but challenge yourself to solve them independe
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1861-rotating-the-box](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1861-rotating-the-box/) | Medium |
+| [1901-find-a-peak-element-ii](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [2373-largest-local-values-in-a-matrix](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/2373-largest-local-values-in-a-matrix/) | Easy |
 | [2643-row-with-maximum-ones](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/2643-row-with-maximum-ones/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/2965-find-missing-and-repeated-values/) | Easy |
