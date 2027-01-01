@@ -1016,6 +1016,7 @@ Feel free to reference solutions, but challenge yourself to solve them independe
 | [0209-minimum-size-subarray-sum](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0268-missing-number](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/0268-missing-number/) | Easy |
+| [0278-first-bad-version](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0374-guess-number-higher-or-lower](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0441-arranging-coins](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/0441-arranging-coins/) | Easy |
@@ -1487,6 +1488,7 @@ Feel free to reference solutions, but challenge yourself to solve them independe
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/0278-first-bad-version/) | Easy |
 | [0374-guess-number-higher-or-lower](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 ## Manacher
 | Problem Name | Difficulty |
