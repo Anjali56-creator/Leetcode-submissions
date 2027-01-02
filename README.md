@@ -542,6 +542,7 @@ Feel free to reference solutions, but challenge yourself to solve them independe
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1957-delete-characters-to-make-fancy-string/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
@@ -628,6 +629,7 @@ Feel free to reference solutions, but challenge yourself to solve them independe
 | [1636-sort-array-by-increasing-frequency](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1748-sum-of-unique-elements/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/Anjali56-creator/Leetcode-submissions/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
